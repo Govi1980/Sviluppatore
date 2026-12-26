@@ -9,6 +9,7 @@ Parte interna di `sviluppatore`: la chiama lei, l'utente no. Usala solo se `svil
 
 1. Parti dagli spunti utili trovati da `sviluppatore-cerca`, se ce ne sono. Riassumi in 3 righe cosa creerai e chiedi conferma.
 2. Skill: usa la skill `skill-creator`. Plugin: usa `create-cowork-plugin`.
+   Per esempi di struttura puoi consultare Everything Claude Code (github.com/affaan-m/ECC, MIT) come riferimento: non copiare file interi. Se riprendi del testo, mantieni l'avviso di copyright e la licenza MIT e dillo.
 3. Tieni la capacità autonoma e breve, in italiano.
 4. Provala con un caso reale prima di consegnarla.
 5. Prima di consegnarla, scansionala con SkillSpector (vedi `sviluppatore`) e mostrami il risultato.
