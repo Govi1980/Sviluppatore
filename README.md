@@ -11,6 +11,13 @@ Quattro skill per Claude, in italiano, che scrivono prompt e trovano o creano nu
 | `sviluppatore-cerca` | Parte interna. Cerca una capacità esistente in 5 fonti in sequenza (le tue skill e connettori, Composio, cataloghi, API pubbliche, `claude-code-setup`) e propone le 5 migliori. |
 | `sviluppatore-crea` | Parte interna. Se non esiste nulla di adatto, e solo con il tuo ok, crea la capacità con `skill-creator` o `create-cowork-plugin`. |
 
+## Installazione
+
+```
+/plugin marketplace add Govi1980/Sviluppatore
+/plugin install sviluppatore@sviluppatore
+```
+
 ## Come si usano
 
 1. Questa cartella è un plugin (`.claude-plugin/plugin.json` + `skills/`). Non ancora installato né pubblicato. Le skill compaiono come `sviluppatore:sviluppatore` ecc.

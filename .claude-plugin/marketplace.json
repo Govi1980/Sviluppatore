@@ -1,0 +1,16 @@
+{
+  "name": "sviluppatore",
+  "owner": {
+    "name": "Govi1980"
+  },
+  "metadata": {
+    "description": "Marketplace del plugin sviluppatore."
+  },
+  "plugins": [
+    {
+      "name": "sviluppatore",
+      "source": "./",
+      "description": "Scrive prompt e trova o crea nuove capacità (skill, plugin, MCP, API) per Claude. In italiano."
+    }
+  ]
+}
